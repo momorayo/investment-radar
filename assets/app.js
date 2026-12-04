@@ -38,7 +38,7 @@
             '<div class="s">자료 기준 ' + esc(r.dataCutoff || '') + '</div></a>';
         }
         if (q) return '';
-        return '<div class="slot empty"><span class="badge ' + m[2] + '">' + m[1] + '</span>이 날짜의 보고서가 아직 없습니다.</div>';
+        return '<div class="slot empty"><span class="badge ' + m[2] + '">' + m[1] + '</span> 보고서가 아직 없습니다.</div>';
       }).join('');
       return '<div class="day"><h2>' + fmtDate(d) + '</h2>' + slots + '</div>';
     }).join('');

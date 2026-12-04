@@ -1,3 +1,0 @@
-ChatGPT GitHub connector write-permission test.
-Created on 2026-12-04.
-This file is temporary and does not affect the Investment Radar website.

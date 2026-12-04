@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>배포 검증 샘플 · Investment Radar</title>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap"><h1><a href="../../index.html" class="brand">Investment Radar</a> · 배포 검증</h1></div></header>
+<main class="wrap">
+<div class="nav"><a href="../../index.html">← 보고서 목록</a></div>
+<article>
+<span class="badge b-us">미국장</span>
+<h1>배포 검증용 샘플 보고서</h1>
+<div class="info">
+<div><b>문서 상태</b>배포 파이프라인 검증용 샘플 · 실제 투자정보 아님</div>
+<div><b>작성일</b>2026년 12월 5일</div>
+<div><b>자료 기준 시각</b>해당 없음 · 테스트 문서</div>
+</div>
+<section class="box">
+<h2>검증 목적</h2>
+<p>이 문서는 ChatGPT가 공개 저장소의 별도 브랜치에 보고서 HTML을 추가하고, 보고서 목록 JSON을 함께 갱신한 뒤 검토용 Pull Request를 생성하는 절차를 검증하기 위한 샘플입니다.</p>
+<p><strong>실제 시장 이벤트, 주가, 기업 발표 또는 투자 판단을 담고 있지 않습니다.</strong></p>
+</section>
+<section class="event">
+<h3>검증 항목</h3>
+<ul>
+<li>보고서 HTML 경로와 공통 CSS 상대경로</li>
+<li>목록 데이터의 필수 필드(id, date, market, title, summary, url)</li>
+<li>기존 보고서 목록 항목 보존</li>
+<li>HTML과 JSON 변경을 하나의 PR로 묶기</li>
+<li>승인 전 기본 브랜치 및 공개 사이트 미변경</li>
+</ul>
+</section>
+<div class="disclaimer">배포 테스트 전용 문서입니다. 실제 투자정보로 사용하지 마세요.</div>
+</article>
+</main>
+<footer class="site"><div class="wrap">Investment Radar</div></footer>
+</body>
+</html>

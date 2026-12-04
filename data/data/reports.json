@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "reports": [
+    {
+      "id": "us-2026-12-04",
+      "date": "2026-12-04",
+      "market": "US",
+      "title": "미국 투자 이벤트 레이더 · 2026년 12월 4일 (금)",
+      "summary": "황 CEO 상원 청문회에서 칩 밀반입 가능성 첫 인정, NSA·빅테크의 포스트퀀텀 암호화 경고로 사이버보안·양자주 급등과 비트코인 급락, OpenAI 자체 칩 300MW 배치 협상 보도.",
+      "dataCutoff": "2026-12-04 06:30 KST",
+      "url": "reports/us/2026-12-04.html",
+      "tags": ["엔비디아", "상원 청문회", "포스트퀀텀", "비트코인", "OpenAI", "Ozempic", "ERock"],
+      "tickers": ["NVDA", "PANW", "CRWD", "IBM", "IONQ", "AVGO", "NVO", "EROC"]
+    }
+  ]
+}

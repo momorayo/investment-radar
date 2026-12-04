@@ -9,19 +9,25 @@
       "summary": "황 CEO 상원 청문회에서 칩 밀반입 가능성 첫 인정, NSA·빅테크의 포스트퀀텀 암호화 경고로 사이버보안·양자주 급등과 비트코인 급락, OpenAI 자체 칩 300MW 배치 협상 보도.",
       "dataCutoff": "2026-12-04 06:30 KST",
       "url": "reports/us/2026-12-04.html",
-      "tags": ["엔비디아", "상원 청문회", "포스트퀀텀", "비트코인", "OpenAI", "Ozempic", "ERock"],
-      "tickers": ["NVDA", "PANW", "CRWD", "IBM", "IONQ", "AVGO", "NVO", "EROC"]
-    },
-    {
-      "id": "us-2026-12-05",
-      "date": "2026-12-05",
-      "market": "US",
-      "title": "배포 검증용 샘플 보고서 (실제 투자정보 아님)",
-      "summary": "ChatGPT 공개 저장소 배포 절차를 확인하기 위한 테스트 문서입니다. 실제 시장 이벤트나 투자정보를 포함하지 않습니다.",
-      "dataCutoff": "테스트 문서 · 자료 기준 시각 해당 없음",
-      "url": "reports/us/2026-12-05.html",
-      "tags": ["배포검증", "테스트"],
-      "tickers": []
+      "tags": [
+        "엔비디아",
+        "상원 청문회",
+        "포스트퀀텀",
+        "비트코인",
+        "OpenAI",
+        "Ozempic",
+        "ERock"
+      ],
+      "tickers": [
+        "NVDA",
+        "PANW",
+        "CRWD",
+        "IBM",
+        "IONQ",
+        "AVGO",
+        "NVO",
+        "EROC"
+      ]
     }
   ]
 }

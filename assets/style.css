@@ -42,6 +42,7 @@ section.box{background:var(--card);border:1px solid var(--line);border-radius:14
 section.box h2{margin:0 0 10px;font-size:1.12rem;color:#fff}
 .legend{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 0;font-size:.85rem;color:var(--muted)}
 .event{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:18px 0}
+.event h2{margin:0 0 10px;font-size:1.12rem;line-height:1.45;color:#fff;border-bottom:1px solid var(--line);padding-bottom:9px;letter-spacing:-.01em}
 .event h3{margin:0 0 6px;font-size:1.15rem;line-height:1.45}
 .event h4{margin:16px 0 4px;font-size:.92rem;color:var(--accent)}
 .event p{margin:4px 0}

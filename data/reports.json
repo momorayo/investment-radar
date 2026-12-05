@@ -56,6 +56,51 @@
         "336260",
         "271940"
       ]
+    },
+    {
+      "id": "us-2026-12-05",
+      "date": "2026-12-05",
+      "market": "US",
+      "title": "미국 투자 이벤트 레이더 — SpaceX 궤도 데이터센터 허가·Alvotech FDA 승인·고용 둔화",
+      "summary": "FCC의 SpaceX Starmind 최대 100만 기 궤도 데이터센터 조건부 허가를 특별 추적하고, Alvotech AVT06·AVT05 FDA 승인, SentinelOne 실적·가이던스 상향, 폴리실리콘 Section 232 조치 발효, 11월 고용 정체와 AI 인프라 수익성 우려, Tesla–SpaceX 합병 협상 미합의 상태를 점검.",
+      "dataCutoff": "2026-12-05 07:00 KST / 2026-12-04 17:00 EST",
+      "url": "reports/us/2026-12-05.html",
+      "tags": [
+        "우주",
+        "FCC",
+        "궤도데이터센터",
+        "바이오",
+        "FDA",
+        "사이버보안",
+        "실적",
+        "무역정책",
+        "폴리실리콘",
+        "고용",
+        "연준",
+        "AI",
+        "Tesla",
+        "SpaceX"
+      ],
+      "tickers": [
+        "SPCX",
+        "TSLA",
+        "ALVO",
+        "TEVA",
+        "REGN",
+        "JNJ",
+        "S",
+        "CRWD",
+        "PANW",
+        "FTNT",
+        "DQ",
+        "FSLR",
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "MRVL",
+        "ORCL",
+        "AMZN"
+      ]
     }
   ]
 }

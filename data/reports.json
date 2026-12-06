@@ -177,6 +177,48 @@
         "GPU임대료"
       ],
       "tickers": []
+    },
+    {
+      "id": "us-2026-12-07",
+      "date": "2026-12-07",
+      "market": "US",
+      "title": "미국 투자 이벤트 레이더 · 2026년 12월 7일",
+      "summary": "Nasdaq 등 미국 거래소의 23/5 거래 확대 개시, 11월 고용 정체와 12월 9일 FOMC·10일 CPI, FCC 위성 광대역 주파수 공유 규정 발효, Eli Lilly Innovation Day를 점검. GPU 임대료는 Silicon Data 네오클라우드 기준 상승 지속이나 독립 호가에서는 H100·H200 약세 신호가 혼재.",
+      "dataCutoff": "2026-12-07T06:55:00+09:00",
+      "url": "reports/us/2026-12-07.html",
+      "tags": [
+        "미국증시",
+        "23/5거래",
+        "Nasdaq",
+        "고용",
+        "FOMC",
+        "CPI",
+        "FCC",
+        "위성",
+        "바이오",
+        "GPU임대료",
+        "Tesla",
+        "SpaceX"
+      ],
+      "tickers": [
+        "NDAQ",
+        "CME",
+        "ICE",
+        "LLY",
+        "NVO",
+        "ASTS",
+        "IRDM",
+        "VSAT",
+        "GSAT",
+        "TSLA",
+        "SPCX",
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "CRWV",
+        "NBIS",
+        "IREN"
+      ]
     }
   ]
 }

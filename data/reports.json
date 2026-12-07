@@ -253,6 +253,48 @@
         "005930",
         "000660"
       ]
+    },
+    {
+      "id": "us-2026-12-08",
+      "date": "2026-12-08",
+      "market": "US",
+      "title": "미국 투자 이벤트 레이더 · 2026년 12월 8일",
+      "summary": "Tesla–SpaceX 기업결합 협상 종료, NVIDIA 10-Q 지연·내부통제 취약점, Centrus 우라늄 농축설비 확장 가속 및 매출 가이던스 상향, BKV의 SM Energy Eagle Ford 자산 20억 달러 인수, Meta Muse EU 출시와 FCC 위성 주파수 공유 규정 발효를 점검. GPU 네오클라우드 임대료 지수는 상승 지속이나 현물·호가 시장은 혼조.",
+      "dataCutoff": "2026-12-08T07:03:00+09:00",
+      "url": "reports/us/2026-12-08.html",
+      "tags": [
+        "Tesla",
+        "SpaceX",
+        "NVIDIA",
+        "내부통제",
+        "원자력",
+        "우라늄농축",
+        "에너지",
+        "M&A",
+        "AI에이전트",
+        "FCC",
+        "위성",
+        "GPU임대료",
+        "FOMC"
+      ],
+      "tickers": [
+        "TSLA",
+        "SPCX",
+        "NVDA",
+        "MU",
+        "AVGO",
+        "LEU",
+        "BKV",
+        "SM",
+        "META",
+        "IRDM",
+        "VSAT",
+        "GSAT",
+        "ASTS",
+        "CRWV",
+        "NBIS",
+        "IREN"
+      ]
     }
   ]
 }

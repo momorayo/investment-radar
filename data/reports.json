@@ -2,6 +2,36 @@
   "version": 1,
   "reports": [
     {
+      "id": "us-2026-12-12",
+      "date": "2026-12-12",
+      "market": "US",
+      "title": "미국 투자 이벤트 레이더 · 2026년 12월 12일",
+      "summary": "Artiva–Pinnacle 합병 및 1억9,000만달러 사모투자, BMS의 Halia Therapeutics 인수 계약을 점검. 12월 11일 미국 증시는 기술주 중심 반등했지만 주간 지수는 모두 하락. GPU 임대료는 H100·H200 단기 약세와 B200·B300 강세가 엇갈려 상승 둔화·세대별 양극화로 판정.",
+      "dataCutoff": "2026-12-12T07:05:00+09:00",
+      "url": "reports/us/2026-12-12.html",
+      "tags": [
+        "미국증시",
+        "바이오",
+        "M&A",
+        "Artiva",
+        "Pinnacle",
+        "BristolMyersSquibb",
+        "에너지",
+        "유가",
+        "GPU임대료",
+        "FCC",
+        "FDA"
+      ],
+      "tickers": [
+        "ARTV",
+        "BMY",
+        "CRWV",
+        "NBIS",
+        "IREN",
+        "NVDA"
+      ]
+    },
+    {
       "id": "kr-2026-12-11",
       "date": "2026-12-11",
       "market": "KR",

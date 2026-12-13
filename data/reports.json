@@ -2,6 +2,47 @@
   "version": 1,
   "reports": [
     {
+      "id": "us-2026-12-14",
+      "date": "2026-12-14",
+      "market": "US",
+      "title": "미국 투자 이벤트 레이더 · 2026년 12월 14일",
+      "summary": "FDA의 Vanda imsidolimab CRL과 Lilly 경구 GLP-1 Foundayo 승인을 점검. SpaceX Colossus 3 애리조나 데이터센터 잠정 구역승인(계획 6GW·500억 달러), QCi의 THAAD 지원용 최대 3,100만 달러 미확정 후속 주문을 분석. 12월 11일 미국 지수는 기술주 반등에도 주간 하락. GPU 임대료는 H100 횡보, H200·B200 주간 약세와 B300 강세가 공존해 상승 둔화·세대별 양극화로 판정.",
+      "dataCutoff": "2026-12-14T06:55:00+09:00",
+      "url": "reports/us/2026-12-14.html",
+      "tags": [
+        "미국증시",
+        "FDA",
+        "바이오",
+        "CRL",
+        "GLP-1",
+        "데이터센터",
+        "SpaceX",
+        "전력",
+        "양자",
+        "국방",
+        "GPU임대료",
+        "FCC",
+        "BIS"
+      ],
+      "tickers": [
+        "VNDA",
+        "ANAB",
+        "LLY",
+        "NVO",
+        "QUBT",
+        "RTX",
+        "LMT",
+        "VST",
+        "CEG",
+        "ETN",
+        "VRT",
+        "NVDA",
+        "CRWV",
+        "NBIS",
+        "IREN"
+      ]
+    },
+    {
       "id": "kr-2026-12-13",
       "date": "2026-12-13",
       "market": "KR",
